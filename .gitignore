@@ -1,0 +1,23 @@
+node_modules/
+
+# Webpack build output (emitted to the project root by webpack.config.js)
+/bundle.*.js
+/index.html
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+
+# Env
+.env
+.env.*
+!.env.example
