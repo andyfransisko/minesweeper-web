@@ -32,6 +32,9 @@ npm start
 - `styled-components`
 - Webpack 4 + Babel
 
+## Demo
+[Demo Website](https://minesweeper.andyfransisko.com)
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
